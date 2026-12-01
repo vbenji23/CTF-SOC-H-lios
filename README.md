@@ -6,7 +6,7 @@ CTF **défensif** jouable dans le navigateur : tu es analyste N1 au SOC d'*Héli
 
 ## 🎮 Jouer
 
-- En ligne : `https://vbenji23.github.io/CTF-SOC-H-lios/`
+- En ligne :  https://vbenji23.github.io/CTF-SOC-H-lios/
 - En local : ouvre `index.html` dans un navigateur. Aucun serveur ni aucune dépendance.
 
 ## 🧰 La console SOC
